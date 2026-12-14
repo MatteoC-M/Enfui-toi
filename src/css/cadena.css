@@ -1,0 +1,19 @@
+body {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: url(../../assets/img/cadena-cage.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.indice {
+  color: rgb(24, 24, 34);
+  z-index: -1;
+  font-size: 20px;
+}
+.indice:hover {
+  color: white;
+  text-shadow: 3px 3px 10px red;
+}
